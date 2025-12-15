@@ -31,7 +31,7 @@ export default function Hero() {
             transition={{ duration: 0.5, delay: 0.1 }}
             className="mb-6 text-5xl font-extrabold tracking-tight sm:text-6xl md:text-7xl lg:text-8xl"
           >
-            <span className="gradient-text">Building Digital</span>
+            <span className="gradient-text ">Building Digital</span>
             <br />
             <span className="text-foreground">Experiences</span>
           </motion.h1>
@@ -40,7 +40,7 @@ export default function Hero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.2 }}
-            className="mx-auto mb-8 max-w-2xl text-lg text-muted-foreground sm:text-xl md:text-2xl"
+            className="mx-auto mb-8 max-w-2xl text-lg text-muted-foreground sm:text-lg md:text-xl"
           >
             {siteConfig.description}. Crafting beautiful, performant web applications with modern technologies.
           </motion.p>

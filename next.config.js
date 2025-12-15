@@ -1,7 +1,10 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   images: { unoptimized: true },
-  reactStrictMode: true, // optional but recommended
+  reactStrictMode: true,
+  turbopack: {
+    root: __dirname,  
+  },
 };
 
 module.exports = nextConfig;
